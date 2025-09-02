@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #000;
+  background: #fff;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+nav .highlight {
+  color: #4d60ff;
+}
+
+nav .contact-btn {
+  background-color: #4dcbff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: black;
+  font-weight: bold;
+}
+
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro-text {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+}
+
+.intro-text h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.intro-text p {
+  margin-bottom: 15px;
+}
+
+.btn-blue {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #4dcbff;
+  padding: 10px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.intro-image {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.intro-image img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.expertise {
+  background: #f9f9f9;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.expertise h3 {
+  max-width: 900px;
+  margin: auto;
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.feature {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 300px;
+  flex: 1;
+  min-width: 250px;
+}
+
+.feature h4 {
+  margin-bottom: 10px;
+  color: #000;
+  font-size: 18px;
+}
